@@ -1,6 +1,5 @@
 anthropic
 beautifulsoup4
-colorama==0.4.6
 openai
 playwright
 PyYAML==6.0.2
@@ -8,3 +7,6 @@ Requests==2.32.3
 tiktoken
 lxml
 python-dotenv
+google-generativeai
+streamlit
+fpdf2
